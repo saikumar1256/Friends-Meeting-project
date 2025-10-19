@@ -1,0 +1,5 @@
+
+{
+  "name": "Team Chat App",
+  "description": "A secure chat application for teams. Users can sign up, create or join groups using a unique team code, and engage in group conversations. All data is stored locally for persistence."
+}
